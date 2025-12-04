@@ -1,0 +1,42 @@
+{
+	"name": "GPU Timing Side-Channel Research",
+	"build": {
+		"dockerfile": "Dockerfile",
+		"context": ".."
+	},
+	"runArgs": [
+		"--gpus=all",
+		"--ipc=host"
+	],
+	"features": {},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cpptools",
+				"ms-vscode.cmake-tools",
+				"NVIDIA.nsight-vscode-edition",
+				"twxs.cmake",
+				"eamodio.gitlens",
+				"llvm-vs-code-extensions.vscode-clangd",
+				"notskm.clang-tidy"
+			],
+			"settings": {
+				"C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+				"C_Cpp.default.compilerPath": "/usr/bin/g++",
+				"C_Cpp.default.cppStandard": "c++17",
+				"C_Cpp.default.cStandard": "c17",
+				"C_Cpp.errorSquiggles": "enabled",
+				"cmake.configureOnOpen": true,
+				"files.eol": "\n",
+				"editor.formatOnSave": true,
+				"C_Cpp.formatting": "clangFormat"
+			}
+		}
+	},
+	"remoteUser": "developer",
+	"postCreateCommand": "bash .devcontainer/post-create.sh",
+	"mounts": [
+		"source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
+	]
+}
+

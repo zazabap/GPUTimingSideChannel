@@ -1,0 +1,52 @@
+# Build artifacts
+*.o
+*.so
+*.a
+*.out
+test_timing
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Results and data
+results/**/*.csv
+results/**/*.json
+results/**/*.pkl
+results/**/*.png
+results/**/*.pdf
+!results/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+
