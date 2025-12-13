@@ -649,3 +649,8 @@ This survey provides a **thorough analysis** of existing research on GPU memory 
 *Focus: GPU Memory Timing Side-Channel Analysis - Viability Assessment*  
 *Conclusion: ✅ HIGHLY VIABLE - Recommended Research Direction*
 
+## Hand Written Note Record
+
+For some concept after reading the paper. Hardware/Software Obfuscation against Timing  Side-channel Attack on a GPU,
+This paper is based on coalesing attack therefore needs a bit introduction on it. 
+

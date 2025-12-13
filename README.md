@@ -70,6 +70,22 @@ Based on the comprehensive research survey, this project follows a three-phase a
 - **CMake** 3.18+ for build system
 - All dependencies are included in the devcontainer Docker image
 
+## Troubleshooting
+
+### GPU Access Issues
+
+If CUDA programs report "No CUDA devices found!" or `nvidia-smi` fails:
+- See [.devcontainer/TROUBLESHOOTING.md](.devcontainer/TROUBLESHOOTING.md) for detailed solutions
+- Most commonly: container needs to be restarted with proper GPU access
+- Run diagnostic: `./scripts/utilities/check_gpu.sh`
+
+### CUDA Compiler Not Found
+
+If `nvcc: command not found`:
+- CUDA paths are configured in `~/.bashrc`
+- Run `source ~/.bashrc` or open a new terminal
+- Verify: `nvcc --version`
+
 ## References
 
 See `Research.md` for comprehensive literature survey and research plan.
